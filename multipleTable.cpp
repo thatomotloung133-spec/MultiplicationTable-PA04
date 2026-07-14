@@ -53,4 +53,4 @@ int main()//this is where the program actually begins running
     std::cout<<"Sum of the table:"<< table.calculateSum()<<std::endl;//show the total sum
 
     return 0;//wrap up the program
-}
+}//Testing branch commit
